@@ -20,6 +20,10 @@ q(1,1)=m
 ---
 
 ```math
+\text{q(k, n+1) is a sequence of numbers, not a vector.}
+```
+
+```math
 q(k, n+1) = (km - n)q(k, n) + mq(k-1, n)
 ```
 
